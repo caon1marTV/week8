@@ -1,0 +1,12 @@
+form{
+    width: 300px;
+    background-color: beige;
+
+    padding: 10px;
+
+    border: 2px dashed blue;
+}
+
+h1{
+    text-align: center;
+}
